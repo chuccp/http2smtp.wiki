@@ -8,3 +8,6 @@ smtp2http就提供了SMTP统一维护管理的功能，只要录入SMTP以及对
 [如何安装](https://github.com/chuccp/smtp2http/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)
 # 后台管理配置
 [后台管理配置](https://github.com/chuccp/smtp2http/wiki/%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0%E9%85%8D%E7%BD%AE)
+# 配置文件说明
+[配置文件说明](https://github.com/chuccp/smtp2http/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
+
