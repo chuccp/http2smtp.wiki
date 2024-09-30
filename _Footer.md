@@ -1,8 +1,9 @@
-# GET请求示例
+# 使用示例
+##  GET请求示例
 ```powershell
 curl 'http://127.0.0.1:12567/sendMail?token=#{token}&content=this%20is%20a%20test'
 ````
-# POST请求
+## POST请求
 ```powershell
 curl -X POST 'http://127.0.0.1:12567/sendMail' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
@@ -12,7 +13,7 @@ curl -X POST 'http://127.0.0.1:12567/sendMail' \
 --data-urlencode 'content=this%20is%20a%20test'
 ```
 
-# 带附件的POST请求
+## 带附件的POST请求
 
 ```powershell
 curl -X POST 'http://127.0.0.1:12567/sendMail' \
